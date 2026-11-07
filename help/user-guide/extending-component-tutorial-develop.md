@@ -533,7 +533,7 @@ Le composant Poster est destiné à être utilisé sur un canal de séquence. Le
 
 La vidéo ci-dessous montre le composant terminé et comment l’ajouter à un canal de séquence. Le canal est ensuite ajouté à un emplacement, puis affecté à un lecteur Screens.
 
->[!VIDEO](https://video.tv.adobe.com/v/22414?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507015?captions=fre_fr&quaity=9)
 
 ## Code terminé {#finished-code}
 
