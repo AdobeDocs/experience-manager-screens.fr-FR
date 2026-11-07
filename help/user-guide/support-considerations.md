@@ -82,7 +82,7 @@ Suivez ce tutoriel qui conclut une série en 5 parties. Il met l’accent sur l
 
 ### Considérations relatives aux projets
 
->[!VIDEO](https://video.tv.adobe.com/v/28383)
+>[!VIDEO](https://video.tv.adobe.com/v/3507257?captions=fre_fr)
 
 *Découvrez comment résoudre les problèmes liés au matériel, aux logiciels et à la connectivité. Explorez les estimations de coûts et les structures d’assistance sur site.*
 

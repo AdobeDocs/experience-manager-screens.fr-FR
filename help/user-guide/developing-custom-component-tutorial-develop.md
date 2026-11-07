@@ -586,7 +586,7 @@ Le code ci-dessous indique les exigences minimales du fichier `pom.xml` pour ce 
 
 La vidéo ci-dessous montre le composant terminé et comment l’ajouter à un canal de séquence. Le canal est ensuite ajouté à un emplacement, puis affecté à un lecteur Screens.
 
->[!VIDEO](https://video.tv.adobe.com/v/22385?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507024?captions=fre_fr&quaity=9)
 
 ## Remarques supplémentaires concernant les composants personnalisés incorporant d’autres pages ou fragments {#additional-considerations}
 

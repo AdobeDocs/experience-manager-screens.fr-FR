@@ -111,7 +111,7 @@ Suivez le tutoriel ci-dessous pour en savoir plus sur la stratégie de contenu, 
 
 ### Considérations relatives à la définition de la portée du projet
 
->[!VIDEO](https://video.tv.adobe.com/v/28380)
+>[!VIDEO](https://video.tv.adobe.com/v/3507212?captions=fre_fr)
 
 *Découvrez la stratégie de contenu, les couches d’E/S, les types de ressources et la segmentation d’audience. Découvrez les tranches horaires, les exigences opérationnelles et les considérations de préparation du site.*
 
