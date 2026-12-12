@@ -67,7 +67,7 @@ Après avoir suivi les étapes précédentes, vous pouvez activer le ciblage dan
 
 ## Présentation de la création avec des triggers de données {#author-targeting}
 
->[!VIDEO](https://video.tv.adobe.com/v/31921)
+>[!VIDEO](https://video.tv.adobe.com/v/3509811?captions=fre_fr)
 
 ## Activation du ciblage dans un canal AEM Screens {#enabling-targeting}
 
